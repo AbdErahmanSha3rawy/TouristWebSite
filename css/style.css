@@ -1,0 +1,500 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Cairo:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo",sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 55px;
+}
+img{
+    max-width: 100%;
+}
+.ClassHeader{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+    background-color: rgb(58,11,102);
+    height: 50px;
+    border-top: red 2px solid;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.ClassHeader nav{
+    display: flex;
+    gap: 15px;
+}
+.ClassHeader nav a{
+    color: white;
+    text-decoration-line: none;
+    width: 100%;
+    font-size: 18px;
+    transition: ease 0.5s;
+}
+.ClassHeader nav a:hover{
+    color: red;
+    transform: scale(1.1);
+}
+
+
+.burger{
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+.burger i{
+    transition: color 0.3s;
+}
+.burger:hover i{
+    color: red;
+}
+
+
+.carsourClass{
+    background: linear-gradient(to right top,rgba(0,0,0,0.7),rgba(0,0,0,0.1));
+    background-image: url(../images/2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.carsourClass div{
+    margin-left: 30px;
+}
+.carsourClass div span{
+    text-transform: capitalize;
+    color: red;
+}
+.carsourClass div h2,.carsourClass div p{
+    margin-bottom: 10px;
+}
+.carsourClass div a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(58,11,102);
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.carsourClass div a:hover{
+    transform: scale(1.1);
+    transition-duration: 1s;
+    background-color: red;
+}
+
+
+.ServicesSection h2{
+    text-align: center;
+    margin: 20px 0;
+}
+.servicescontainer{
+    display: grid;
+    padding: 50px;
+    grid-template-columns: repeat(3,30%);
+    gap: 50px;
+    justify-content: center;
+}
+.servicescontainer .card{
+    text-align: center;
+    box-shadow: 3px 3px 10px 6px gray;
+    padding: 50px;
+}
+.servicescontainer .card .iconShap{
+    color: rgb(58,11,102);
+    font-size: 50px;
+}
+.servicescontainer .card h3 ,.servicescontainer .card .iconShap{
+    margin-bottom: 10px;
+}
+.servicescontainer .card h3{
+    color: red;
+}
+
+.Portfolio{
+    background: linear-gradient(to right top,rgba(0,0,0,0.7),rgba(0,0,0,0.1));
+    background-image: url(../images/hotels-in-cairo-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: white;
+}
+.Portfolio h2{
+    margin: 20px 0;
+    border-bottom: red 2px solid;
+    display: inline-block;
+}
+.Portfolio .container{
+    display: grid;
+    padding: 50px;
+    grid-template-columns: repeat(3,30%);
+    gap: 50px;
+    justify-content: center;
+}
+.Portfolio .container .item{
+    text-align: center;
+    box-shadow: 3px 3px 10px 6px gray;
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: white;
+    color: black;
+}
+.Portfolio .container .item img{
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: fill;
+}
+.Portfolio .container .item p{
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px;
+    line-height: 1.6;
+}
+.Portfolio .container .item a{
+    text-decoration: none;
+    color: white;
+    background-color: rgb(58,11,102);
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    width: 30%;
+}
+.Portfolio .container .item a:hover{
+    transform: scale(1.1);
+    transition-duration: 1s;
+    background-color: red;
+    margin-bottom: 20px;
+}
+
+
+.NTIA71aGroup{
+    display: flex;
+    align-items: center;
+    height: 50vh;
+    padding: 50px;
+}
+.NTIA71aGroup .NTIA71aGroup-Img{
+    width: 25%;
+}
+.NTIA71aGroup .NTIA71aGroup-Img iframe{
+    border-radius: 10px;
+    border: none;
+    height: 200px;
+}
+.NTIA71aGroup .NTIA71aGroup-desc{
+    width: 70%;
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    margin-left: 30px;
+}
+
+.members{
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: linear-gradient(to right top,rgba(0,0,0,0.7),rgba(0,0,0,0.1));
+    background-image: url(../images/MinyaBG.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding: 50px;
+    align-items: center;
+}
+.members img{
+    width: 16em;
+    height: 16em;
+    border: 2px white solid;
+    border-radius: 49% 51% 50% 50% / 100% 2% 98% 0%;
+}
+
+
+.map{
+    padding: 10px;
+    box-shadow: 3px 3px 10px 6px gray;
+    width: 80%;
+    display: flex;
+    justify-self: center;
+    margin-bottom: 50px;
+    border-radius: 5px;
+}
+.map iframe{
+    width: 100%;
+}
+
+
+footer{
+    background-color: rgb(58,11,102);
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+::-webkit-scrollbar{
+    width: 20px;
+}
+
+::-webkit-scrollbar-track{
+    box-shadow: inset 0 0 5px grey;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: rgb(58,11,102);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: #b30000;
+}
+
+
+.UP{
+    color: red;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    padding: 40px 10px;
+    font-size: 40px;
+}
+.UP:hover{
+    color: rgb(58,11,102);
+    transform: scale(1.1);
+    transition-duration: 1s;
+}
+
+
+.contact{
+    background: #17d5eb;
+    background: linear-gradient(90deg, rgba(23, 213, 235, 1) 0%, rgba(137, 240, 233, 1) 74%, rgba(252, 255, 254, 1) 100%);
+    text-align: center;
+    padding: 50px;
+    margin-bottom: 50px;
+}
+.contact h2{
+    color: white;
+    margin-bottom: 40px;
+    border-bottom: solid white;
+    display: inline-block;
+}
+.contact .inputform{
+    position: relative;
+    margin-bottom: 20px;
+}
+.contact .inputform input{
+    width: 100%;
+    height: 50px;
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+}
+.contact .inputform label{
+    position: absolute;
+    left: 10px;
+    top: 30%;
+    font-size: 12px;
+    pointer-events: none;
+    transition: ease 1s;
+}
+.contact .inputform input:hover ~ label,.inputform input:valid ~ label{
+    opacity: 0;
+    top: 4%;
+}
+.contact .send{
+    background-color: rgb(58,11,102);
+    color: white;
+    padding: 8px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: ease 0.5s;
+}
+.contact .send:hover{
+    transform: scale(1.2);
+    background-color: #b30000;
+}
+
+
+@media (max-width: 992px){
+    .ClassHeader{
+        padding: 0 30px;
+    }
+    .servicescontainer,
+    .Portfolio .container{
+        grid-template-columns: repeat(2, 45%);
+        gap: 30px;
+        padding: 30px;
+    }
+    .NTIA71aGroup{
+        padding: 30px;
+    }
+    .NTIA71aGroup .NTIA71aGroup-Img{
+        width: 35%;
+    }
+    .NTIA71aGroup .NTIA71aGroup-desc{
+        width: 65%;
+        font-size: 18px;
+        margin-left: 15px;
+    }
+    .members img{
+        width: 12em;
+        height: 12em;
+    }
+}
+
+
+@media (max-width: 768px){
+
+  
+    .ClassHeader{
+        padding: 0 20px;
+    }
+    .burger{
+        display: block;
+    }
+    .ClassHeader nav{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background-color: rgb(58,11,102);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+    .ClassHeader nav.open{
+        max-height: 400px;
+    }
+    .ClassHeader nav a{
+        padding: 14px 20px;
+        border-top: 1px solid rgba(255,255,255,0.15);
+    }
+    .ClassHeader nav a:hover{
+        transform: none;
+        background-color: rgba(255,255,255,0.08);
+    }
+
+    
+    .carsourClass,
+    .Portfolio,
+    .members{
+        background-attachment: scroll;
+    }
+
+    .carsourClass div{
+        margin: 0 20px;
+    }
+
+   
+    .servicescontainer,
+    .Portfolio .container{
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 25px;
+    }
+    .servicescontainer .card{
+        padding: 30px 20px;
+    }
+    .Portfolio .container .item a{
+        width: auto;
+        padding: 10px 25px;
+    }
+
+    
+    .NTIA71aGroup{
+        flex-direction: column;
+        height: auto;
+        padding: 30px 20px;
+        gap: 15px;
+    }
+    .NTIA71aGroup .NTIA71aGroup-Img{
+        width: 100%;
+    }
+    .NTIA71aGroup .NTIA71aGroup-Img iframe{
+        width: 100%;
+    }
+    .NTIA71aGroup .NTIA71aGroup-desc{
+        width: 100%;
+        margin-left: 0;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+   
+    .members{
+        height: auto;
+        flex-wrap: wrap;
+        padding: 30px 20px;
+    }
+    .members img{
+        width: 10em;
+        height: 10em;
+    }
+
+  
+    .map{
+        width: 94%;
+    }
+    .map iframe{
+        height: 300px;
+    }
+
+    .contact{
+        padding: 30px 20px;
+    }
+
+    .UP{
+        font-size: 32px;
+        padding: 30px 5px;
+    }
+}
+
+
+@media (max-width: 480px){
+    .ClassHeader h2{
+        font-size: 18px;
+    }
+    .carsourClass div h2{
+        font-size: 22px;
+    }
+    .carsourClass div p{
+        font-size: 14px;
+    }
+    .NTIA71aGroup .NTIA71aGroup-desc{
+        font-size: 15px;
+    }
+    .members img{
+        width: 8em;
+        height: 8em;
+    }
+    footer{
+        font-size: 14px;
+    }
+}
